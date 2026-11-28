@@ -8,7 +8,7 @@ import Image from 'next/image'
 import type { ReactNode } from 'react'
 
 // W4: Juan Tur Gadea
-const TAGLINE = 'Bicycle workshops on campus · a site by the Campus Cycle team'
+const TAGLINE = 'Bicycle workshops on campus · a site by Juan Tur Gadea'
 
 type HeroProps = {
   title: string
